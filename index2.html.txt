@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Narien Solutions</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f9;
+}
+
+header{
+background:#0b3d91;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#082c6c;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#e9f1ff;
+padding:70px;
+text-align:center;
+}
+
+section{
+padding:40px;
+}
+
+h2{
+color:#0b3d91;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.box{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+input,select,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0b3d91;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* WhatsApp Button */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Narien Solutions</h1>
+<p>Insurance & Investment Experts</p>
+</header>
+
+<nav>
+<a href="#plans">Insurance Plans</a>
+<a href="#calculator">Investment Calculator</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Secure Your Future Today</h1>
+<p>Health | Life | Travel | Motor | Investment | Pension</p>
+</div>
+
+<section id="plans">
+
+<h2>Our Insurance Plans</h2>
+
+<div class="grid">
+
+<div class="box">
+<h3>Health Insurance (CARE)</h3>
+<ul>
+<li>100% Bonus Every Year</li>
+<li>No Room Rent Capping</li>
+<li>Unlimited Restore</li>
+<li>Non Medical Coverage</li>
+<li>Annual Health Checkup</li>
+<li>No Co-Payment</li>
+<li>100% Bill Settlement</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Life Insurance (HDFC)</h3>
+<ul>
+<li>Premium Pay 5 / 10 / 15 Years</li>
+<li>Return of Premium Available</li>
+<li>Life Coverage Protection</li>
+<li>Family Financial Security</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Travel Insurance</h3>
+<ul>
+<li>Medical Emergency Coverage</li>
+<li>Trip Protection</li>
+<li>Lost Baggage Cover</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Motor Insurance</h3>
+<ul>
+<li>Third Party Coverage</li>
+<li>Vehicle Damage Protection</li>
+<li>Personal Accident Cover</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Home Insurance</h3>
+<ul>
+<li>Natural Disaster Coverage</li>
+<li>Fire Accident Protection</li>
+<li>Theft Coverage</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Stock Insurance</h3>
+<ul>
+<li>Natural Disaster Cover</li>
+<li>Fire Accident Protection</li>
+<li>Theft Coverage</li>
+</ul>
+</div>
+
+<div class="box">
+<h3>Personal Accident Policy</h3>
+<ul>
+<li>Accident Coverage</li>
+<li>Hospital Bills Coverage</li>
+<li>First Aid Expense Coverage</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section id="calculator">
+
+<h2>Investment Return Calculator</h2>
+
+<div class="box">
+
+<label>Investment Amount (₹)</label>
+<input type="number" id="amount" placeholder="Enter amount">
+
+<label>Investment Years</label>
+<select id="years">
+<option value="5">5 Years</option>
+<option value="10">10 Years</option>
+<option value="30">30 Years</option>
+</select>
+
+<button onclick="calculate()">Calculate</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Narien Solutions</h2>
+
+<div class="box">
+
+<p><b>📞 Phone:</b> 8248970203</p>
+<p><b>📧 Email:</b> nariensolutions2572@gmail.com</p>
+
+<h3>Customer Enquiry Form</h3>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<select>
+<option>Select Insurance Plan</option>
+<option>Health Insurance</option>
+<option>Life Insurance</option>
+<option>Motor Insurance</option>
+<option>Travel Insurance</option>
+<option>Investment Plan</option>
+<option>Pension Plan</option>
+</select>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Narien Solutions</p>
+<p>Phone: 8248970203</p>
+<p>Email: nariensolutions2572@gmail.com</p>
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918248970203" target="_blank">
+Chat on WhatsApp
+</a>
+
+<script>
+
+function calculate(){
+
+let amount=document.getElementById("amount").value;
+let years=document.getElementById("years").value;
+
+if(amount==""){
+document.getElementById("result").innerHTML="Please enter amount";
+return;
+}
+
+let result=amount*years*2;
+
+document.getElementById("result").innerHTML="Estimated Return: ₹ "+result;
+
+}
+
+</script>
+
+</body>
+</html>
